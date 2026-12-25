@@ -7,7 +7,7 @@ An interactive Power BI report that explores space missions launched from 1957 t
 > [!TIP]
 > **▶️ Play the video for a quick tour of the report**
 
-[DRAG THE .MP4 HERE WHEN EDITING ON GITHUB]
+https://github.com/user-attachments/assets/3c201d11-81e9-46c7-8a12-1936e44b3af7
 
 ## Project overview
 Since the launch of Sputnik in 1957, thousands of missions have been sent into space by governments and private companies. This project analyses 4,630 space missions to understand how launch activity and reliability have changed over time. It answers questions such as:
