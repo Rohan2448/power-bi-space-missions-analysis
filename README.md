@@ -149,6 +149,7 @@ SELECTCOLUMNS (
 
 **Both pages**
 - Slicers for country of launch and year range, plus a reset button
+- Drill through from the summary page to the details page, with a back button to return
 
 ## Tools
 Power BI Desktop · Power Query · DAX · Power BI Service
