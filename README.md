@@ -2,7 +2,7 @@
 
 An interactive Power BI report that explores space missions launched from 1957 to 2022 by year, country of launch, company, rocket and mission outcome.
 
-**[View the live report](https://app.powerbi.com/view?r=eyJrIjoiYWEyNTA2MTQtOGY1Mi00NzQ0LTgxMGEtY2Q5NjJjZjAxYzVlIiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
+**[View the live report](https://app.powerbi.com/view?r=eyJrIjoiZWVmZDA2ODQtNDdmMS00MGMzLWJiYzYtMjVmY2RlYzQ5ZDA5IiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
 
 > [!TIP]
 > **▶️ Play the video for a quick tour of the report**
